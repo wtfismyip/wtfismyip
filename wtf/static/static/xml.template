@@ -1,8 +1,8 @@
 <wtf>
-     <your-fucking-ip-address>{{.Address}}</your-fucking-ip-address>
-     <your-fucking-location>{{.Geo}}</your-fucking-location>
-     <your-fucking-hostname>{{.Hostname}}</your-fucking-hostname>
-     <your-fucking-isp>{{.ISP}}</your-fucking-isp>
+     <your-fucking-ip-address>{{.Address | html}}</your-fucking-ip-address>
+     <your-fucking-location>{{.Geo | html}}</your-fucking-location>
+     <your-fucking-hostname>{{.Hostname | html}}</your-fucking-hostname>
+     <your-fucking-isp>{{.ISP | html}}</your-fucking-isp>
      <your-fucking-tor-exit>{{.Tor}}</your-fucking-tor-exit>
-     <your-fucking-country-code>{{.CountryCode}}</your-fucking-country-code>
+     <your-fucking-country-code>{{.CountryCode | html}}</your-fucking-country-code>
 </wtf>
